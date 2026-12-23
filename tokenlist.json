@@ -52,6 +52,13 @@
       "symbol": "wUSDT",
       "decimals": 18,
       "logoURI": "https://raw.githubusercontent.com/pixelgenius-id/vex-evm-tokenlist/main/assets/0x3a59c1dd7535cfc1181a758758e06cd98a175bc8.png"
+    },
+    {
+      "chainId": 6736,
+      "address": "0x9307f3a22dcb0d0470b58e8fdf4d30c12f870de2",
+      "name": "Wisp Token",
+      "symbol": "WISP",
+      "decimals": 18
     }
   ]
 }
